@@ -8,6 +8,11 @@ Paper coming soon | [Project page](https://joshua-ren.github.io/learning-dynamic
 
 Every time a model learns something new, it changes something else. This repository provides minimal implementations for the paper's token-level interaction analysis, forgetting experiments, and plasticity-loss experiments. The code exposes how an update helps or harms another behavior through two channels, then follows that interaction from one-step validation to accumulated erosion and long-horizon loss of learnability.
 
+## IMPORTANT!
+
+Just find some numerical issues in the plasticity loss part, trying to refine the draft in the next version. The calculation of R is a bit problematic; sorry about that.
+The eigenvalue analysis of the readout part is fine. Will fix that in the PDF of the next version!
+
 ## One interaction, two channels, three tasks
 
 For an updating token `u` and an observed token `o`, the paper approximates the change in observed log-probability as
